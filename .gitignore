@@ -1,0 +1,7 @@
+# Raw downloads are large and the notebook can download them again
+data/raw/
+
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
