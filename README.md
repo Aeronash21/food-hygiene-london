@@ -12,7 +12,7 @@ A data visualisation project on London's food businesses. It looks at how Food H
 
 | Path | Contents |
 | --- | --- |
-| `food_hygiene_london.ipynb` | The analysis notebook |
+| `foodHygieneLondon.ipynb` | The analysis notebook |
 | `data/processed/` | The London data used in the analysis |
 | `data/raw/` | Original downloads. Not committed, because the files are large; the notebook downloads them again |
 | `figures/` | Charts used in the report |
@@ -27,4 +27,4 @@ A data visualisation project on London's food businesses. It looks at how Food H
 
 1. Use Python 3 with pandas, requests, matplotlib and seaborn. Anaconda includes all four.
 2. Download the ONS postcode lookup by hand and save it as `data/raw/ons_postcode_lsoa_lookup.csv`. Section 2.3 of the notebook gives the steps.
-3. Open `food_hygiene_london.ipynb` and run all cells. The FSA and deprivation files download automatically.
+3. Open `foodHygieneLondon.ipynb` and run all cells. The FSA and deprivation files download automatically.
